@@ -1,0 +1,16 @@
+Student_ID,Gender,Attendance,Study_Hours,Internal_Marks,Assignment_Scores,Final_Exam_Marks
+S101,Male,85,25,22,15,40
+S102,Female,92,30,28,18,45
+S103,Male,65,15,12,10,25
+S104,Female,75,20,18,12,30
+S105,Male,45,10,8,5,15
+S106,Female,88,28,25,16,42
+S107,Male,95,35,29,19,48
+S108,Female,55,12,10,8,20
+S109,Male,78,22,20,14,35
+S110,Female,82,24,21,15,38
+S111,Male,60,18,14,11,28
+S112,Female,98,38,30,20,50
+S113,Male,50,14,9,7,18
+S114,Female,85,26,24,17,41
+S115,Male,70,19,16,13,32
